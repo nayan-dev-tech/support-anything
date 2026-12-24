@@ -1,0 +1,35 @@
+name: Bug Report
+description: Report a crash, false diagnostic, download error, or UI issue.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the bug and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open Support Anything
+        2. Click ...
+        3. See error ...
+    validations:
+      required: true
+  - type: textarea
+    id: probe
+    attributes:
+      label: Output of `support-anything --probe`
+      description: Helps us reproduce on your exact GPU/driver/OS!
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: scan_log
+    attributes:
+      label: Scan / Launch Log (optional)
+      render: text

@@ -1,0 +1,16 @@
+name: Feature Request
+description: Suggest a new backend, optimizer setting, runtime, or UX improvement.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Feature Description
+      description: Explain what you want to add and why it helps low-end PC users.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Proposed Design / Official Upstream Link (if runtime)

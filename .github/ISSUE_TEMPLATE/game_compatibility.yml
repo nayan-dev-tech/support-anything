@@ -1,0 +1,49 @@
+name: Game / App Compatibility Report
+description: Share whether a game or app works with a specific backend (helps build our community database!).
+title: "[Compat]: App Name — Backend"
+labels: ["compatibility"]
+body:
+  - type: input
+    id: app_name
+    attributes:
+      label: Game or App Name & Version
+      placeholder: "e.g. Blender 4.2.23 LTS"
+    validations:
+      required: true
+  - type: dropdown
+    id: backend
+    attributes:
+      label: Backend Used
+      options:
+        - Native
+        - Mesa OpenGL 4.x (llvmpipe)
+        - Mesa OpenGL 4.x (d3d12)
+        - Mesa OpenGL 4.x (zink)
+        - Mesa Vulkan (Lavapipe)
+        - DXVK (DX8-11 -> Vulkan)
+        - vkd3d-proton (DX12 -> Vulkan)
+    validations:
+      required: true
+  - type: dropdown
+    id: status
+    attributes:
+      label: Result
+      options:
+        - Works great
+        - Launches & usable (slower CPU fallback)
+        - Launches with minor glitches
+        - Crashes / fails to launch
+        - Blocked by Anti-Cheat (expected)
+    validations:
+      required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: GPU, CPU & RAM
+      placeholder: "e.g. Intel HD Graphics 4000 / i7-3770 / 8 GB RAM"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Settings & Notes (GL version override, threads, extra args, FPS)

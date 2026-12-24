@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320" role="img" aria-label="Support Anything — Pure-Rust Windows Compatibility Launcher &amp; Optimizer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070A10"/>
+      <stop offset="50%" stop-color="#0D1422"/>
+      <stop offset="100%" stop-color="#13112B"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="18%" cy="35%" r="48%">
+      <stop offset="0%" stop-color="#00E0FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#00E0FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="85%" cy="65%" r="50%">
+      <stop offset="0%" stop-color="#8260FF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#8260FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#7DF0FF"/>
+      <stop offset="100%" stop-color="#A890FF"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E0FF"/>
+      <stop offset="100%" stop-color="#8260FF"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E2B44" stroke-width="0.7" opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#glowCyan)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#glowViolet)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="17" fill="none" stroke="#243452" stroke-width="2"/>
+
+  <!-- Geometric Emblem -->
+  <g transform="translate(88, 92)">
+    <rect x="0" y="0" width="112" height="112" rx="24" fill="#0F1726" stroke="url(#accentBar)" stroke-width="2.5"/>
+    <path d="M56 22 L86 39 L86 73 L56 90 L26 73 L26 39 Z" fill="none" stroke="#00E0FF" stroke-width="3"/>
+    <path d="M56 22 L56 90 M26 39 L86 73 M86 39 L26 73" stroke="#8260FF" stroke-width="1.8" opacity="0.65"/>
+    <circle cx="56" cy="56" r="10" fill="#00E0FF"/>
+    <circle cx="56" cy="56" r="5" fill="#070A10"/>
+  </g>
+
+  <!-- Title & Tagline -->
+  <text x="232" y="128" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="60" font-weight="800" letter-spacing="2" fill="url(#titleGrad)">SUPPORT ANYTHING</text>
+  <rect x="232" y="142" width="380" height="3.5" rx="2" fill="url(#accentBar)"/>
+  <text x="232" y="182" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="21" font-weight="500" fill="#B8C7E0">Pure-Rust Windows Compatibility Launcher, Diagnostics &amp; API Translation Hub</text>
+  <text x="232" y="210" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="16" fill="#7D90B0">Run modern OpenGL 4.x, Vulkan 1.3+, DX11 &amp; DX12 apps cleanly on low-end PCs — zero System32 edits.</text>
+
+  <!-- Bottom Feature Chips -->
+  <g transform="translate(232, 240)" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13" font-weight="700">
+    <rect x="0" y="0" width="132" height="30" rx="15" fill="#0A2A36" stroke="#00E0FF" stroke-width="1.2"/>
+    <text x="66" y="20" text-anchor="middle" fill="#63ECFF">100% PURE RUST</text>
+
+    <rect x="144" y="0" width="142" height="30" rx="15" fill="#1D163A" stroke="#8260FF" stroke-width="1.2"/>
+    <text x="215" y="20" text-anchor="middle" fill="#C4B2FF">MESA3D 26.3.2</text>
+
+    <rect x="298" y="0" width="118" height="30" rx="15" fill="#0E2C24" stroke="#1FE08A" stroke-width="1.2"/>
+    <text x="357" y="20" text-anchor="middle" fill="#5DF2AE">DXVK + VKD3D</text>
+
+    <rect x="428" y="0" width="166" height="30" rx="15" fill="#2B1822" stroke="#FF4E6C" stroke-width="1.2"/>
+    <text x="511" y="20" text-anchor="middle" fill="#FF8FA3">ANTI-CHEAT SAFE</text>
+
+    <rect x="606" y="0" width="144" height="30" rx="15" fill="#141E30" stroke="#42587D" stroke-width="1.2"/>
+    <text x="678" y="20" text-anchor="middle" fill="#B8CBEB">16.8 MB PORTABLE</text>
+  </g>
+</svg>

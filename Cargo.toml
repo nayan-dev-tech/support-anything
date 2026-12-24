@@ -1,0 +1,54 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/core",
+    "crates/runtimes",
+    "crates/ui",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+license = "GPL-3.0-or-later"
+
+[workspace.dependencies]
+support-anything-core = { path = "crates/core" }
+support-anything-runtimes = { path = "crates/runtimes" }
+
+eframe = { version = "0.38", default-features = false, features = ["default_fonts", "wgpu", "clipboard"] }
+egui = "0.38"
+flate2 = { version = "1.1", default-features = false, features = ["rust_backend"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+rfd = "0.18"
+ruzstd = "0.9"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sevenz-rust2 = "0.30"
+sha2 = "0.11"
+tar = "0.4"
+thiserror = "2.0"
+ureq = { version = "3.6", default-features = false, features = ["rustls", "json"] }
+wgpu = { version = "30.0", default-features = false, features = ["wgsl", "vulkan", "dx12", "gles", "std", "parking_lot"] }
+
+[workspace.lints.rust]
+unsafe_op_in_unsafe_fn = "warn"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+unwrap_used = "warn"
+expect_used = "allow"
+panic_in_result_fn = "warn"
+undocumented_unsafe_blocks = "warn"
+dbg_macro = "warn"
+todo = "warn"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = "symbols"
+panic = "unwind"
+
+[profile.dev.package."*"]
+opt-level = 2
